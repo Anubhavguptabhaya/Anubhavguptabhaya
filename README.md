@@ -10,6 +10,12 @@
 
 ### Featured Open Source
 
+- **[fetch-blackbox](https://www.npmjs.com/package/fetch-blackbox)** ([GitHub](https://github.com/Anubhavguptabhaya/fetch-blackbox)) — Zero-dependency outbound `fetch` flight recorder for Node.js that catches missing timeouts, N+1 HTTP calls, duplicate in-flight requests, retry storms, and slow requests.
+
+  ```bash
+  npm install fetch-blackbox
+  ```
+
 - **[@anguptab/tilt-3d](https://www.npmjs.com/package/@anguptab/tilt-3d)** ([GitHub](https://github.com/Anubhavguptabhaya/tilt-3d)) — Zero-dependency, accessible 3D tilt and parallax card effect with full TypeScript support.
 
   ```bash
